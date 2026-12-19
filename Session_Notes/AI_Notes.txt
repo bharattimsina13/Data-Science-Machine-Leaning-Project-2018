@@ -1,0 +1,21 @@
+Business goal 
+
+Narrow AI - all data types + ML+ DL+ NLP+ CV+PA  = Apps  = retrieval chatbot
+
+Generative AI  - all data types + DL+ NLP+ CV = apps = programming lang  - c, c++,java,golang,sas,r, pyth
+
+Humanoid AI - robotics + all data types + DL + optmization tech + NLG+NLI+ MV
+
+
+machine learning engineer - Generative AI  - all data types + DL+ NLP+ CV
+
+                              - ML+DL+PA = prog lang = java, python , R
+							  
+							  
+NLP ENgineer = TEXT data - data sizes doesn't matter - NLP+ML+DL + prog lang 
+
+CV ENgineer = IMage data = DL+CV + programming java, C++, python
+
+Tabular DATA = 
+
+cv+dl = converts image to text = NLP+DL+ML = text data into table = rows & cols =ML+stats+visual = insights

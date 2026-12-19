@@ -1,0 +1,24 @@
+1.Create a ML Model using R, Python, JAVA, SAS, SPSS, WEKA
+2.Create a Webapp using Flask/Django(Python) , R shiny+Plumbr
+3.Commit code in Git Repository
+4.Create an account in Heroku(Paas), MS Azure, AWS cloud service
+5.Link Git code rep to Heroku
+6.Deploy Model
+7.Webapp is ready
+
+
+
+
+tools for model development
+
+Python IDLE
+Python Spyder - IDE
+Python Pycharm - IDE
+
+
+on premise - apps, data, security, GRC, os, storage, virtualization, network,hardware
+
+cloud services - saas, iaas, paas
+saas - apps, data, security, GRC, os, storage, virtualization, network
+iaas- apps, data, os, storage, virtualization, network
+paas - apps, data
