@@ -1,0 +1,12 @@
+REAL DATA DOWNLOAD
+
+1. Open the official 2018 NSCH Census release:
+https://www.census.gov/data/datasets/2018/demo/nsch/nsch2018.html
+2. Under '2018 Topical Data and Input Files', download the STATA ZIP.
+3. Extract the .dta file.
+4. Save it as data/nsch_2018_topical.dta in this project folder.
+5. In RStudio, open this folder as the project root and run:
+source('R/01_analysis.R')
+
+The data are not bundled here. This project uses the genuine public-use microdata;
+no synthetic observations are substituted for the real dataset.
